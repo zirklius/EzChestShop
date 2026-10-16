@@ -6,7 +6,9 @@ public class DefaultHikariSettings implements CustomHikariSettings {
     @Override
     public HikariConfig getHikariConfig(EzqlCredentials creds) {
         HikariConfig hikariConfig = new HikariConfig();
-        hikariConfig.setJdbcUrl("jdbc:mysql://" + creds.getHost() + ":" + creds.getPort() + "/" + creds.getDatabase() + "?useSSL=" + creds.useSSL());
+        hikariConfig.setJdbcUrl("jdbc:mysql://" + creds.getHost() + ":" + creds.getPort() + "/" + creds.getDatabase()
+                + "?useSSL=" + creds.useSSL()
+                + "&allowPublicKeyRetrieval=true");
         hikariConfig.setDriverClassName("com.mysql.cj.jdbc.Driver");
         hikariConfig.setUsername(creds.getUsername());
         hikariConfig.setPassword(creds.getPassword());

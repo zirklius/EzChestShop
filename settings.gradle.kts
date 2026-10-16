@@ -82,4 +82,5 @@ pluginManagement {
 
 include("core")
 include("internal:v26_2")
+include("internal:v26_3")
 include("paper-plugin")

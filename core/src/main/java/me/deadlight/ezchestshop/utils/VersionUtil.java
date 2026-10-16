@@ -18,6 +18,7 @@ public final class VersionUtil {
     private VersionUtil() {}
 
     public enum MinecraftVersion {
+        v26_3(5023, "26.3", "me.deadlight.ezchestshop.internal.v26_3.NmsHandleImpl"),
         v26_2(4903, "26.2", "me.deadlight.ezchestshop.internal.v26_2.NmsHandleImpl");
 
         private static final Int2ObjectMap<MinecraftVersion> SUPPORTED_VERSIONS = new Int2ObjectOpenHashMap<>();
