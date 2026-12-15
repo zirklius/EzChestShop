@@ -31,7 +31,7 @@ dependencies {
     compileOnly("com.palmergames.bukkit.towny:towny:0.103.0.7")
     compileOnly("net.coreprotect:coreprotect:24.0")
     compileOnly("com.github.Slimefun:Slimefun4:RC-37")
-    compileOnly("net.alex9849.advancedregionmarket:advancedregionmarket:3.5.5")
+    compileOnly(project(":stubs:advancedregionmarket"))
     compileOnly("me.clip:placeholderapi:2.12.3")
     compileOnly("com.sk89q.worldguard:worldguard-bukkit:7.0.19")
 }

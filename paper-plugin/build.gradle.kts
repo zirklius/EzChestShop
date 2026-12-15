@@ -12,6 +12,7 @@ dependencies {
     implementation(project(":core"))
     implementation(project(":internal:v26_2"))
     implementation(project(":internal:v26_3"))
+    implementation(project(":internal:v26_4"))
 }
 
 gitProperties {

@@ -44,13 +44,6 @@ dependencyResolutionManagement {
             }
         }
 
-//      maven("https://nexus.alex9849.net/repository/maven-releases/") {
-        maven("https://maven.nouish.no/repository/maven-releases/") {
-            content {
-                includeGroup("net.alex9849.advancedregionmarket")
-            }
-        }
-
         maven("https://repo.extendedclip.com/content/repositories/placeholderapi/") {
             content {
                 includeModule("me.clip", "placeholderapi")
@@ -81,6 +74,8 @@ pluginManagement {
 }
 
 include("core")
+include("stubs:advancedregionmarket")
 include("internal:v26_2")
 include("internal:v26_3")
+include("internal:v26_4")
 include("paper-plugin")
